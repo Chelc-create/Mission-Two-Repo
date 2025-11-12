@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding your personal trainer</title>
+    <link rel="stylesheet" href="quiz.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Puddles&display=swap" rel="stylesheet">
+
+    <script src="quiz.js" defer></script>
+</head>
+<body>
+    <!-----------------------Introduction Page -------------------------->
+    <div class="intro-wrapper">
+  <div class="intro" id="intro-container">
+    <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Meowscles Quiz</h1>
+      <h2>Discover your dream <em>Purrrr-sonal</em> Trainer!</h2>
+
+     <div class="input-group">
+  <label for="nameInput">Name:</label>
+  <input type="text" id="nameInput" placeholder="Please enter your name">
+</div>
+
+<div class="input-group">
+  <label for="ageInput">Age:</label>
+  <input type="number" id="ageInput" placeholder="Please enter your age">
+</div>
+
+      <button id="start-btn">Start Quiz!</button>
+    </header>
+  </div>
+</div>
+
+
+
+    <!---------------------------Quiz------------------------------------->
+    <div class ="quiz1" id="quiz">
+<div class = "quiz-box">
+<div class="question" id="q1-container">
+   <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Question 1</h1>
+  <h2>What is your ideal way to end a workout?</h2>
+  <label><input type="radio" name="q1" value="ginger">A: A cozy nap and deep breathing 🧘‍♂️</label><br>
+  <label><input type="radio" name="q1" value="mewyonce">B: A celebratory dance and sparkle ✨</label><br>
+  <label><input type="radio" name="q1" value="amber">C: Stretching with perfect form 🧘‍♀️</label><br>
+  <label><input type="radio" name="q1" value="meowgi">D: Protein shake and mirror selfies 💪</label><br><br>
+  <button class="next-btn">Next</button>
+</div>
+</div>
+
+<div class="question" id="q2-container">
+  <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Question 2</h1>
+  <h2> What's your favourite gym accessory?</h2>
+  <label><input type="radio" name="q2" value="ginger">A: A lavender scented yoga mat 🌸</label><br>
+  <label><input type="radio" name="q2" value="mewyonce">B: Sparkly headband and glitter water bottle ✨</label><br>
+  <label><input type="radio" name="q2" value="amber">C: Gym rings and a stopwatch ⏱️</label><br>
+  <label><input type="radio" name="q2" value="meowgi">D: Tuna-scented protein shake and resistance bands 🐟</label><br><br>
+    <button class="back-btn">Back</button>
+  <button class="next-btn">Next</button>
+ 
+
+</div>
+
+<div class="question" id="q3-container">
+  <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Question 3</h1>
+  <h2>How much intensity do you want in your workouts?</h2><br>
+    <h4>(1 = gentle stretching, 5 = scream-at-you bootcamp)</h4>
+   
+  <label><input type="radio" name="q3" value="ginger">1 – I just want to nap in warrior pose 😴</label><br>
+  <label><input type="radio" name="q3" value="mewyonce">2 – A playful groove is enough for me 🕺</label><br>
+  <label><input type="radio" name="q3" value="amber">4 – Form is everything. I crave that pain✨</label><br>
+  <label><input type="radio" name="q3" value="meowgi">5 – Push me till I meow 🐈‍⬛💥</label><br><br>
+   <button class="back-btn">Back</button>
+  <button class="next-btn">Next</button>
+</div>
+
+<div class="question" id="q4-container">
+  <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Question 4</h1>
+  <h2>How should your trainer cheer you on?</h2>
+  <label><input type="radio" name="q4" value="ginger">A: “You are a floating leaf on the wind…” 🍃</label><br>
+  <label><input type="radio" name="q4" value="mewyonce">B: “YESSS! Look at that cute sweat shine!” ✨</label><br>
+  <label><input type="radio" name="q4" value="amber">C: A single approving nod. That’s it. 😼</label><br>
+  <label><input type="radio" name="q4" value="meowgi">D: Screams motivational quotes at full volume 📢</label><br><br>
+ <button class="back-btn">Back</button>
+  <button class="next-btn">Next</button>
+  </div>
+
+  <div class="question" id="q5-container">
+    <header class="personal-trainers">
+      <h1 class="rubik-puddles-regular">Question 5</h1>
+  <h2>What's your dream post-workout reward?</h2>
+  <label><input type="radio" name="q5" value="ginger">A: A calming tea, foot massage, and a cat cuddle 🫖</label><br>
+  <label><input type="radio" name="q5" value="mewyonce">B: A disco cooldown and a selfie for the gram 🪩</label><br>
+  <label><input type="radio" name="q5" value="amber">C: Deep tissue foam rolling and a protein bar 💪</label><br>
+  <label><input type="radio" name="q5" value="meowgi">D: An ice bath and 500 push-ups. For fun ❄️</label><br><br>
+   <button class="back-btn">Back</button>
+   <div>
+   <button id="submit">Submit Quiz</button>
+   </div>
+
+</div>
+    </div>
+
+    <!----------------------------- Results Page--------------------------->
+    <!-- Create a container that will hold multiple images -->
+    <div id ="resultsPage" style="display: none;">
+        <h2 id = "resultsText"></h2>
+    <div id ="trainerImageContainer"></div>
+    <p id = "trainerInfo"></p>
+    <button id = "restartBtn">Restart Quiz!</button>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
